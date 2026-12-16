@@ -1,0 +1,11 @@
+# Explicit public source list
+*
+!.gitignore
+!README.md
+!Start.cmd
+!requirements.txt
+!app.py
+!library.py
+!core.py
+!shape.py
+!i18n.py
